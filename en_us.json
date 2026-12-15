@@ -1,0 +1,9 @@
+{
+  "item.vpncraft.smartphone": "Smartphone",
+  "item.vpncraft.vpn_card": "VPN Card",
+  "itemGroup.vpncraft": "VPNCraft",
+
+  "vpncraft.gui.locked_title": "Access Restricted",
+  "vpncraft.gui.connect_vpn": "Connect VPN",
+  "vpncraft.gui.no_card": "No VPN Card"
+}

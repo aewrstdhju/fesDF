@@ -1,0 +1,33 @@
+{
+  "item.vpncraft.smartphone": "Смартфон",
+  "item.vpncraft.vpn_card": "VPN-карта",
+  "itemGroup.vpncraft": "VPNCraft",
+
+  "vpncraft.app.mutube": "MuTube",
+  "vpncraft.app.telega": "Telega",
+  "vpncraft.app.cloudbox": "OblakoBox",
+  "vpncraft.app.instagrust": "InstaGrust",
+  "vpncraft.app.vatsapp": "VatsApp",
+  "vpncraft.app.toptok": "TopTok",
+  "vpncraft.app.chirper": "Chirper",
+  "vpncraft.app.facebloc": "FaceBlok",
+  "vpncraft.app.zvukify": "Zvukify",
+  "vpncraft.app.flicknet": "FlickNet",
+  "vpncraft.app.threadit": "Threadit",
+  "vpncraft.app.rabotin": "RabotIn",
+  "vpncraft.app.pinboard": "PinBoard",
+  "vpncraft.app.snapghost": "SnapGhost",
+  "vpncraft.app.streamit": "StreamIt",
+  "vpncraft.app.drivebox": "DriveBox",
+  "vpncraft.app.viborok": "ViborOk",
+  "vpncraft.app.signull": "SigNull",
+  "vpncraft.app.behansbox": "BehansBox",
+  "vpncraft.app.sredaread": "SredaRead",
+  "vpncraft.app.kursogo": "KursoGo",
+  "vpncraft.app.zvonok": "ZvonOk",
+  "vpncraft.app.hubgit": "HubGit",
+
+  "vpncraft.gui.locked_title": "Доступ ограничен",
+  "vpncraft.gui.connect_vpn": "Подключить VPN",
+  "vpncraft.gui.no_card": "Нет VPN-карты"
+}

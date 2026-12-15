@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "vpncraft",
+  "version": "${version}",
+  "name": "VPNCraft",
+  "description": "Телефон с 18 вымышленными приложениями, часть из которых заблокирована и открывается только по одному через VPN-слот.",
+  "authors": ["you"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/vpncraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.vpncraft.VPNCraftMod"],
+    "client": ["com.vpncraft.client.VPNCraftClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
